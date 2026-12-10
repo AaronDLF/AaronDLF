@@ -8,11 +8,12 @@
 - 🏛️ Data & Analytics intern at Colombia's **Procuraduría General de la Nación**, building an unsupervised NLP pipeline (TF-IDF + hierarchical clustering) that organizes news articles into clusters and higher-level macro-groups
 - 🥈 **2nd place worldwide** with team **VerbaNexAI** at **[MSLG-SPA 2026](https://github.com/MelanySaez/mslg-spa-2026)** (IberLEF 2026), a shared task on machine translation between Mexican Sign Language glosses and Spanish
 - 📄 Co-author of a paper published in **CEUR Workshop Proceedings** (IberLEF 2026) on in-context learning for low-resource sign language translation
-- 🥉 **3rd place, Best Use of Data** at **NASA Space Apps Challenge 2025** (Barranquilla, Colombia) with team **VerbaNexAI**, for our tool **[EnergySpace](https://github.com/AaronDLF/nasa-space-apps-challenge-EnergySpace)**
-- 🚢 Co-developing **[Nautic](https://github.com/MelanySaez/Nautic)**, an AI system that detects and classifies anomalies in ship hulls using computer vision (YOLO, RT-DETR, Mask R-CNN)
-- 🌍 Hackathon builder: **NASA Space Apps** (EnergySpace) and **CoAfina** (E-Waste 360°)
-- 🧠 Implementing **ML algorithms from scratch in C** and studying **Transformer architectures** (*Attention Is All You Need*)
-- 💬 Ask me about **Python, PyTorch, LLMs, RAG, FastAPI, Django REST Framework, Ruby on Rails**
+- 🔭 **NASA Space Apps Challenge 2026**: built **[Iris](https://github.com/MelanySaez/Iris)**, a web app to explore the sky with real NASA SPHEREx data
+- 🥉 3rd place, Best Use of Data at NASA Space Apps 2025 with **[EnergySpace](https://github.com/AaronDLF/nasa-space-apps-challenge-EnergySpace)**
+- 🚢 Co-developed **[Nautic](https://github.com/MelanySaez/Nautic)**, an AI system that detects and classifies anomalies in ship hulls using computer vision (YOLO, RT-DETR, Mask R-CNN)
+- 🌍 Hackathon builder: **NASA Space Apps** (Iris, EnergySpace) and **CoAfina** (E-Waste 360°)
+- 🧠 Practicing **C** and implementing **ML algorithms from scratch**
+- 💬 Ask me about **Python, C, LLMs & RAG, NLP, Computer Vision**
 - 📫 Contact me: **aaron10lopfortich@gmail.com**
 - ✨ Secondary GitHub account: **[AaronDaliLF](https://github.com/AaronDaliLF)**
 
@@ -57,11 +58,12 @@
 
 | Project | Description | Stack |
 |---|---|---|
+| 🔭 [Iris](https://github.com/MelanySaez/Iris) | NASA Space Apps 2026. Explore the sky with real SPHEREx data: wavelengths, epochs and catalogs | Python · FastAPI · React |
 | 🤟 [MSLG-SPA 2026](https://github.com/MelanySaez/mslg-spa-2026) | 🥈 2nd place globally + published paper. Bidirectional translation between Mexican Sign Language glosses and Spanish using retrieval-augmented few-shot and many-shot in-context learning | Python · LLMs · RAG · Sentence-Transformers |
-| 🌍 [EnergySpace](https://github.com/AaronDLF/nasa-space-apps-challenge-EnergySpace) | 🥉 3rd place, Best Use of Data with team VerbaNexAI (NASA Space Apps 2025, Barranquilla). Interactive world map of power plants with an AI module that predicts viable energy sources | Python · Jupyter · ML |
 | 🚢 [Nautic](https://github.com/MelanySaez/Nautic) | AI-assisted detection and classification of anomalies in ship hulls | Computer Vision · YOLO · RT-DETR · Mask R-CNN |
-| ♻️ [CoAfina](https://github.com/MelanySaez/CoAfina) | E-Waste 360° hackathon project | TypeScript |
 | 🧠 [machine-learning-algorithms](https://github.com/AaronDLF/machine-learning-algorithms) | Machine learning algorithms implemented from scratch | C |
+| 🌍 [EnergySpace](https://github.com/AaronDLF/nasa-space-apps-challenge-EnergySpace) | 🥉 NASA Space Apps 2025. World map of power plants with AI energy predictions | Python · Jupyter · ML |
+| ♻️ [CoAfina](https://github.com/MelanySaez/CoAfina) | E-Waste 360° hackathon project | TypeScript |
 
 ---
 
@@ -95,7 +97,7 @@
 <a href="https://aws.amazon.com/"><img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"></a>
 <a href="https://github.com/features/actions"><img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"></a>
 <a href="https://vercel.com/"><img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
-<a href="https://www.heroku.com/"><img alt="Heroku" src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white"></a>
+<a href="https://railway.com/"><img alt="Railway" src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white"></a>
 
 ### Databases & Tools
 <a href="https://www.postgresql.org/"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"></a>
