@@ -110,6 +110,6 @@
 ## GitHub Statistics 📊
 
 <p align="center">
-  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=AaronDLF&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=AaronDLF&theme=github_dark&hide_border=true&layout=compact&langs_count=8" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=AaronDLF&show_icons=true&theme=github_dark&hide_border=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AaronDLF&theme=github_dark&hide_border=true&layout=compact&langs_count=8" height="165" />
 </p>
