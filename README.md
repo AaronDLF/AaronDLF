@@ -9,7 +9,7 @@
 - 🥈 **2nd place worldwide** with team **VerbaNexAI** at **[MSLG-SPA 2026](https://github.com/MelanySaez/mslg-spa-2026)** (IberLEF 2026), a shared task on machine translation between Mexican Sign Language glosses and Spanish
 - 📄 Co-author of a paper published in **CEUR Workshop Proceedings** (IberLEF 2026) on in-context learning for low-resource sign language translation
 - 🔭 **NASA Space Apps Challenge 2026**: built **[Iris](https://github.com/MelanySaez/Iris)**, a web app to explore the sky with real NASA SPHEREx data
-- 🥉 3rd place, Best Use of Data at NASA Space Apps 2025 with **[EnergySpace](https://github.com/AaronDLF/nasa-space-apps-challenge-EnergySpace)**
+- 🥉 **3rd place, Best Use of Data** at NASA Space Apps 2025 (**Barranquilla, Colombia** local event) with **[EnergySpace](https://github.com/AaronDLF/nasa-space-apps-challenge-EnergySpace)**
 - 🚢 Co-developed **[Nautic](https://github.com/MelanySaez/Nautic)**, an AI system that detects and classifies anomalies in ship hulls using computer vision (YOLO, RT-DETR, Mask R-CNN)
 - 🌍 Hackathon builder: **NASA Space Apps** (Iris, EnergySpace) and **CoAfina** (E-Waste 360°)
 - 🧠 Practicing **C** and implementing **ML algorithms from scratch**
@@ -62,7 +62,7 @@
 | 🤟 [MSLG-SPA 2026](https://github.com/MelanySaez/mslg-spa-2026) | 🥈 2nd place globally + published paper. Bidirectional translation between Mexican Sign Language glosses and Spanish using retrieval-augmented few-shot and many-shot in-context learning | Python · LLMs · RAG · Sentence-Transformers |
 | 🚢 [Nautic](https://github.com/MelanySaez/Nautic) | AI-assisted detection and classification of anomalies in ship hulls | Computer Vision · YOLO · RT-DETR · Mask R-CNN |
 | 🧠 [machine-learning-algorithms](https://github.com/AaronDLF/machine-learning-algorithms) | Machine learning algorithms implemented from scratch | C |
-| 🌍 [EnergySpace](https://github.com/AaronDLF/nasa-space-apps-challenge-EnergySpace) | 🥉 NASA Space Apps 2025. World map of power plants with AI energy predictions | Python · Jupyter · ML |
+| 🌍 [EnergySpace](https://github.com/AaronDLF/nasa-space-apps-challenge-EnergySpace) | 🥉 3rd place, Best Use of Data at NASA Space Apps 2025 (Barranquilla). World map of power plants with AI energy predictions | Python · Jupyter · ML |
 | ♻️ [CoAfina](https://github.com/MelanySaez/CoAfina) | E-Waste 360° hackathon project | TypeScript |
 
 ---
